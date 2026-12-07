@@ -6,8 +6,8 @@
 <main>
 <h1>Privacy Policy</h1>
 <p class="lead">Nudge keeps what it knows about your TVs on your iPhone. It has no account, no ads and no tracking.</p>
-<p class="muted">Last updated: November 30, 2026 · Applies to Nudge: TV Remote 1.0 for iPhone</p>
-<div class="card"><strong>The short version:</strong> the app talks to the TVs on your own Wi‑Fi network and to Apple for purchases. It does not collect personal data, does not send analytics, and does not share anything with advertisers or data brokers.</div>
+<p class="muted">Last updated: December 7, 2026 · Applies to Nudge: TV Remote 1.0.1 and later for iPhone</p>
+<div class="card"><strong>The short version:</strong> the app talks to the TVs on your own Wi‑Fi network and to Apple for purchases. It does not collect data that identifies you, sends only anonymous usage statistics (through TelemetryDeck, explained below), and does not share anything with advertisers or data brokers.</div>
 
 <h2>What the app stores on your iPhone</h2>
 <ul>
@@ -23,13 +23,19 @@
 <p>Nudge Pro is sold through Apple's In‑App Purchase. Apple processes the payment. The app only learns whether Pro is active on your Apple Account; it never sees your payment details. Manage or cancel a subscription in <em>Settings › [your name] › Subscriptions</em>.</p>
 
 <h2>Analytics, ads and tracking</h2>
-<p>Version 1.0 sends no analytics, crash reports or usage data, shows no ads, and does not track you across apps or websites. If a future version adds anonymous usage statistics, this page will be updated before that version is released, and the App Store privacy details will change with it.</p>
+<p>Nudge shows no ads and does not track you across apps or websites. It does use <a href="https://telemetrydeck.com">TelemetryDeck</a>, a privacy-focused analytics service, to count anonymous usage statistics: for example whether setup was finished, which screens and purchase steps are reached, and whether a first remote command was sent.</p>
+<ul>
+<li><strong>What is sent:</strong> an event name plus simple values such as a step number, a yes/no or a count. It never includes the name, IP address or serial number of your TV, or anything you type. The TelemetryDeck SDK also adds basic device and app information to every event, such as the model of your iPhone, the iOS version, the language and region set on your iPhone, your time zone, the screen size, accessibility settings and text size (for example Bold Text and Reduce Motion), the app version, the date and time of use, and session statistics. See TelemetryDeck's <a href="https://docs.telemetrydeck.com/ingest/default-parameters/">list of default parameters</a>.</li>
+<li><strong>Device ID:</strong> an anonymous ID derived from Apple's per-app-vendor identifier, hashed on your iPhone and hashed again by TelemetryDeck, so it can count how many people use the app without knowing who they are. It is not your Apple Account and not Apple's advertising identifier (IDFA), and it is not linked to you.</li>
+<li><strong>App Store privacy details:</strong> Product Interaction and Device ID, used only for analytics, not linked to you and not used for tracking.</li>
+<li><strong>No IDFA, no ATT prompt:</strong> Nudge does not use the advertising identifier, so it does not ask for App Tracking Transparency permission.</li>
+</ul>
 
 <h2>Demo TV</h2>
 <p>The built‑in Demo TV is a simulated TV that runs inside the app on your iPhone. Using it sends nothing over the network.</p>
 
 <h2>Children</h2>
-<p>The app does not knowingly collect any personal information from anyone, including children.</p>
+<p>The app does not knowingly collect information that identifies anyone, including children.</p>
 
 <h2>This website</h2>
 <p>This site is static and sets no cookies or analytics. It is hosted on GitHub Pages, which, like any web host, processes standard request logs such as IP address and browser type.</p>
